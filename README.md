@@ -23,6 +23,7 @@ This repository contains a project to build a **prediction model for salary hike
   - seaborn
   - scikit-learn
 
-Install dependencies:
+Install dependencies:[Salary_Data.csv](https://github.com/user-attachments/files/24173422/Salary_Data.csv)
+
 ```bash
 pip install -r python_model/requirements.txt
